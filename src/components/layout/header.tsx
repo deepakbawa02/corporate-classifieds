@@ -74,10 +74,9 @@ export function Header() {
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
             <Package className="h-6 w-6 text-blue-600" />
-            <span className="hidden font-bold text-xl sm:inline-block">
-              Corporate Classifieds
+            <span className="font-bold text-xl">
+              Sectco
             </span>
-            <span className="font-bold text-xl sm:hidden">CC</span>
           </Link>
 
           {/* Search Bar - Desktop */}

@@ -11,12 +11,13 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "Corporate Classifieds - Buy & Sell Within Your Company",
-    template: "%s | Corporate Classifieds",
+    default: "Sectco - Buy & Sell Within Your Company",
+    template: "%s | Sectco",
   },
   description:
     "A trusted marketplace for corporate employees to buy and sell items within their community. Verified corporate email required.",
   keywords: [
+    "sectco",
     "classifieds",
     "corporate marketplace",
     "buy sell",

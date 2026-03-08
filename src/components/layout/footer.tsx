@@ -10,7 +10,7 @@ export function Footer() {
           <div className="space-y-4">
             <Link href="/" className="flex items-center space-x-2">
               <Package className="h-6 w-6 text-blue-600" />
-              <span className="font-bold text-lg">Corporate Classifieds</span>
+              <span className="font-bold text-lg">Sectco</span>
             </Link>
             <p className="text-sm text-gray-600">
               A trusted marketplace for corporate employees to buy and sell
@@ -122,8 +122,7 @@ export function Footer() {
 
         <div className="mt-8 pt-8 border-t text-center text-sm text-gray-600">
           <p>
-            &copy; {new Date().getFullYear()} Corporate Classifieds. All rights
-            reserved.
+            &copy; {new Date().getFullYear()} Sectco. All rights reserved.
           </p>
         </div>
       </div>
